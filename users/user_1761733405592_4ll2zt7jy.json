@@ -6,7 +6,21 @@
     "email": "",
     "plan": "free"
   },
-  "leagues": [],
-  "isOwner": {},
-  "lastUpdated": "2025-10-29T10:23:25.929Z"
+  "leagues": [
+    {
+      "id": "league_1761733428979",
+      "name": "Test",
+      "description": "Test",
+      "isPublic": true,
+      "members": 1,
+      "seasons": [],
+      "championships": [],
+      "announcements": [],
+      "created": "2025-10-29T10:23:48.979Z"
+    }
+  ],
+  "isOwner": {
+    "league_1761733428979": true
+  },
+  "lastUpdated": "2025-10-29T10:23:48.979Z"
 }
